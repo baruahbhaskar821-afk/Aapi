@@ -4,14 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Happy Birthday Riya 💗</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<title>Happy Birthday Zohra 💗</title>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
 *{
     margin:0;
     padding:0;
@@ -20,88 +17,24 @@
 
 body{
     min-height:100vh;
-    font-family:'Poppins',sans-serif;
     overflow-x:hidden;
-    color:#6b3650;
+    font-family:Poppins,sans-serif;
+    color:#713c55;
 
     background:
-        radial-gradient(circle at 20% 20%, #fff7fb 0%, transparent 30%),
-        radial-gradient(circle at 80% 80%, #ffe0ee 0%, transparent 35%),
-        linear-gradient(135deg,#ffd9e8,#fff0f6,#ffdce9);
+    radial-gradient(circle at 15% 15%,#fff 0%,transparent 28%),
+    radial-gradient(circle at 85% 85%,#ffd9e8 0%,transparent 35%),
+    linear-gradient(135deg,#ffd9e8,#fff1f7,#ffdce9);
 }
-
-/* ================= BACKGROUND ================= */
-
-.bg-hearts{
-    position:fixed;
-    inset:0;
-    pointer-events:none;
-    overflow:hidden;
-    z-index:0;
-}
-
-.heart{
-    position:absolute;
-    bottom:-50px;
-    animation:floatHeart linear infinite;
-    opacity:.6;
-}
-
-@keyframes floatHeart{
-    0%{
-        transform:translateY(0) rotate(0deg);
-        opacity:0;
-    }
-    15%{
-        opacity:.7;
-    }
-    100%{
-        transform:translateY(-110vh) rotate(360deg);
-        opacity:0;
-    }
-}
-
-/* ================= MUSIC ================= */
-
-.music-btn{
-    position:fixed;
-    top:18px;
-    right:18px;
-    z-index:1000;
-
-    border:none;
-    background:rgba(255,255,255,.85);
-    color:#d85d8a;
-
-    width:48px;
-    height:48px;
-    border-radius:50%;
-
-    font-size:20px;
-    cursor:pointer;
-
-    box-shadow:0 8px 25px rgba(120,50,80,.15);
-
-    transition:.3s;
-}
-
-.music-btn:hover{
-    transform:scale(1.08);
-}
-
-/* ================= PAGE ================= */
 
 .page{
     display:none;
     min-height:100vh;
-
-    padding:70px 20px 40px;
-
-    position:relative;
-    z-index:1;
-
+    padding:60px 18px 35px;
     align-items:center;
     justify-content:center;
+    position:relative;
+    z-index:2;
 }
 
 .page.active{
@@ -110,252 +43,208 @@ body{
 
 .container{
     width:100%;
-    max-width:900px;
+    max-width:850px;
     text-align:center;
 }
 
-/* ================= TEXT ================= */
-
-.small-title{
-    font-size:13px;
+.small{
+    font-size:12px;
     letter-spacing:3px;
-    text-transform:uppercase;
-    color:#c86b91;
+    color:#c65c88;
     margin-bottom:12px;
 }
 
-h1{
+h1,h2,h3{
     font-family:'Dancing Script',cursive;
-    font-size:clamp(55px,13vw,100px);
-    color:#bd4e7b;
-    line-height:1;
-    margin-bottom:15px;
+    color:#bb4e7a;
+}
+
+h1{
+    font-size:clamp(60px,15vw,105px);
 }
 
 h2{
-    font-family:'Dancing Script',cursive;
-    font-size:clamp(38px,9vw,65px);
-    color:#bd4e7b;
+    font-size:clamp(42px,10vw,70px);
     margin-bottom:15px;
 }
 
 h3{
-    font-family:'Dancing Script',cursive;
-    font-size:34px;
-    color:#bd4e7b;
+    font-size:35px;
 }
 
 .subtitle{
-    font-size:15px;
-    color:#8a5269;
-    line-height:1.8;
-    max-width:600px;
+    max-width:620px;
     margin:0 auto 25px;
+    line-height:1.8;
+    font-size:15px;
 }
 
-/* ================= CARD ================= */
-
 .card{
+    max-width:720px;
+    margin:auto;
+    padding:32px 22px;
+
+    border-radius:30px;
+
     background:rgba(255,255,255,.72);
     backdrop-filter:blur(15px);
 
     border:1px solid rgba(255,255,255,.8);
-    border-radius:30px;
 
-    padding:35px 25px;
-
-    box-shadow:
-        0 20px 60px rgba(145,60,95,.13),
-        inset 0 1px rgba(255,255,255,.8);
-
-    margin:auto;
-    max-width:700px;
+    box-shadow:0 20px 60px rgba(130,50,85,.13);
 }
 
-/* ================= BUTTON ================= */
-
 .btn{
-    border:none;
-    outline:none;
-
+    border:0;
     padding:14px 25px;
-    margin:7px;
+    margin:6px;
 
     border-radius:50px;
 
-    font-family:'Poppins',sans-serif;
-    font-weight:600;
-    font-size:14px;
-
     color:white;
-    background:linear-gradient(135deg,#e875a2,#c94f7e);
+    background:linear-gradient(135deg,#e779a5,#c95080);
 
-    box-shadow:0 10px 25px rgba(201,79,126,.25);
-
+    font-weight:600;
     cursor:pointer;
+
+    box-shadow:0 10px 25px rgba(190,70,115,.25);
 
     transition:.3s;
 }
 
 .btn:hover{
-    transform:translateY(-3px) scale(1.02);
-    box-shadow:0 15px 30px rgba(201,79,126,.3);
+    transform:translateY(-3px);
 }
 
 .btn.secondary{
-    color:#bd4e7b;
     background:white;
+    color:#bd527d;
 }
 
-.navigation{
-    margin-top:25px;
+/* FLOATING HEARTS */
+
+.bg{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
 }
 
-/* ================= WELCOME ================= */
+.float{
+    position:absolute;
+    bottom:-50px;
+    animation:floatUp linear forwards;
+    opacity:.7;
+}
 
-.big-heart{
+@keyframes floatUp{
+    0%{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+
+    15%{
+        opacity:.7;
+    }
+
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* WELCOME */
+
+.heart{
     width:120px;
     height:120px;
-
-    margin:0 auto 25px;
 
     display:flex;
     align-items:center;
     justify-content:center;
 
-    font-size:65px;
+    margin:0 auto 25px;
 
-    background:rgba(255,255,255,.65);
     border-radius:50%;
 
-    box-shadow:0 20px 45px rgba(200,80,120,.18);
+    background:rgba(255,255,255,.7);
 
-    animation:heartbeat 1.5s infinite;
+    font-size:65px;
+
+    box-shadow:0 20px 45px rgba(190,70,115,.15);
+
+    animation:pulse 1.5s infinite;
 }
 
-@keyframes heartbeat{
-    0%,100%{transform:scale(1);}
-    50%{transform:scale(1.08);}
+@keyframes pulse{
+    50%{
+        transform:scale(1.08);
+    }
 }
 
-/* ================= CAKE ================= */
+/* CAKE */
 
 .cake{
-    font-size:105px;
-    margin:10px 0 20px;
+    font-size:100px;
+    margin-bottom:15px;
 
-    animation:cakeFloat 3s ease-in-out infinite;
+    animation:cake 3s ease-in-out infinite;
 }
 
-@keyframes cakeFloat{
-    0%,100%{transform:translateY(0);}
-    50%{transform:translateY(-8px);}
+@keyframes cake{
+    50%{
+        transform:translateY(-8px);
+    }
 }
 
-/* ================= COUNTDOWN ================= */
-
-.countdown{
-    display:flex;
-    justify-content:center;
-    gap:10px;
-    flex-wrap:wrap;
-
-    margin:25px 0;
-}
-
-.time-box{
-    min-width:75px;
-    padding:12px;
-
-    background:white;
-    border-radius:18px;
-
-    box-shadow:0 8px 20px rgba(130,60,90,.1);
-}
-
-.time-box strong{
-    display:block;
-    font-size:23px;
-    color:#c55482;
-}
-
-.time-box span{
-    font-size:10px;
-    color:#9b6a7e;
-}
-
-/* ================= MESSAGE ================= */
+/* MESSAGE */
 
 .message{
     line-height:2;
-    font-size:15px;
-    color:#765164;
+    max-width:620px;
     margin:20px auto;
-    max-width:600px;
+    font-size:15px;
 }
 
 .signature{
     font-family:'Dancing Script',cursive;
     font-size:30px;
-    color:#c65382;
-    margin-top:20px;
+    color:#c45482;
 }
 
-/* ================= BALLOONS ================= */
+/* BALLOONS */
 
 .balloons{
     display:grid;
     grid-template-columns:repeat(3,1fr);
     gap:18px;
-
     max-width:650px;
     margin:30px auto;
 }
 
 .balloon{
-    height:150px;
-
-    border-radius:50% 50% 45% 45%;
+    height:145px;
 
     display:flex;
     align-items:center;
     justify-content:center;
 
-    font-size:38px;
+    border-radius:50%;
+
+    font-size:40px;
 
     cursor:pointer;
 
-    background:linear-gradient(135deg,#ffb4d0,#f07da8);
+    background:linear-gradient(135deg,#ffb8d2,#ed7ca9);
 
-    box-shadow:
-        inset -10px -15px 20px rgba(170,50,100,.12),
-        0 10px 25px rgba(170,70,110,.12);
+    box-shadow:0 12px 25px rgba(160,60,100,.13);
 
-    transition:.3s;
-}
-
-.balloon:nth-child(2){
-    background:linear-gradient(135deg,#ffd0df,#ff9fc1);
-}
-
-.balloon:nth-child(3){
-    background:linear-gradient(135deg,#ffc1d8,#ee83ad);
-}
-
-.balloon:nth-child(4){
-    background:linear-gradient(135deg,#ffb8d4,#ff8db7);
-}
-
-.balloon:nth-child(5){
-    background:linear-gradient(135deg,#ffd6e5,#ffabc8);
-}
-
-.balloon:nth-child(6){
-    background:linear-gradient(135deg,#ffc0d8,#ed7da9);
+    transition:.4s;
 }
 
 .balloon:hover{
-    transform:translateY(-8px) scale(1.04);
+    transform:translateY(-8px);
 }
 
 .balloon.popped{
@@ -363,55 +252,32 @@ h3{
     opacity:0;
 }
 
-/* ================= LETTER ================= */
+/* LETTER */
 
 .envelope{
-    width:min(500px,90%);
-    height:300px;
-
-    margin:30px auto;
-
-    background:#fff8fb;
-
-    border-radius:20px;
+    max-width:500px;
+    height:280px;
+    margin:25px auto;
 
     display:flex;
     align-items:center;
     justify-content:center;
 
-    cursor:pointer;
+    border-radius:22px;
+
+    background:#fff8fb;
 
     box-shadow:0 20px 50px rgba(120,50,80,.15);
 
-    position:relative;
-    overflow:hidden;
-}
+    cursor:pointer;
 
-.envelope::before{
-    content:"";
-    position:absolute;
-    top:0;
-    left:0;
-
-    width:100%;
-    height:100%;
-
-    background:
-        linear-gradient(135deg,transparent 49%,#f6c1d5 50%,transparent 51%),
-        linear-gradient(225deg,transparent 49%,#f6c1d5 50%,transparent 51%);
-}
-
-.envelope-content{
-    position:relative;
-    z-index:2;
-
-    font-size:55px;
+    font-size:70px;
 
     transition:.4s;
 }
 
-.envelope.open .envelope-content{
-    transform:translateY(-20px);
+.envelope:hover{
+    transform:scale(1.02);
 }
 
 .letter{
@@ -419,45 +285,27 @@ h3{
 
     text-align:left;
 
+    padding:25px;
+
     background:white;
     border-radius:20px;
 
-    padding:25px;
-
     line-height:1.9;
-
-    color:#765164;
-
-    animation:letterShow .5s ease;
 }
 
 .letter.show{
     display:block;
 }
 
-@keyframes letterShow{
-    from{
-        opacity:0;
-        transform:translateY(20px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-}
-
-/* ================= REASONS ================= */
+/* REASONS */
 
 .reasons{
     display:grid;
     grid-template-columns:repeat(3,1fr);
     gap:15px;
-
-    margin:30px auto;
-    max-width:750px;
 }
 
-.reason-card{
+.reason{
     height:160px;
     perspective:1000px;
     cursor:pointer;
@@ -469,22 +317,18 @@ h3{
 
     position:relative;
 
-    transition:transform .7s;
     transform-style:preserve-3d;
+    transition:.7s;
 }
 
-.reason-card.flipped .reason-inner{
+.reason.flipped .reason-inner{
     transform:rotateY(180deg);
 }
 
-.reason-front,
-.reason-back{
+.front,
+.back{
     position:absolute;
     inset:0;
-
-    backface-visibility:hidden;
-
-    border-radius:20px;
 
     display:flex;
     align-items:center;
@@ -492,109 +336,81 @@ h3{
 
     padding:15px;
 
-    box-shadow:0 10px 25px rgba(130,60,90,.1);
+    border-radius:20px;
+
+    backface-visibility:hidden;
+
+    box-shadow:0 10px 25px rgba(120,50,80,.1);
 }
 
-.reason-front{
-    background:rgba(255,255,255,.8);
+.front{
+    background:white;
     font-size:38px;
 }
 
-.reason-back{
-    background:linear-gradient(135deg,#fff,#ffe8f1);
+.back{
+    background:#fff0f6;
     transform:rotateY(180deg);
 
     font-size:13px;
     line-height:1.6;
 }
 
-/* ================= GIFT ================= */
+/* GIFT */
 
 .gift{
-    font-size:120px;
-    cursor:pointer;
-
     display:inline-block;
 
-    animation:giftFloat 2s ease-in-out infinite;
+    font-size:120px;
+
+    cursor:pointer;
+
+    animation:gift 2s infinite ease-in-out;
 }
 
-@keyframes giftFloat{
-    0%,100%{
-        transform:translateY(0) rotate(-2deg);
-    }
+@keyframes gift{
     50%{
-        transform:translateY(-10px) rotate(2deg);
+        transform:translateY(-10px) rotate(3deg);
     }
 }
 
-.gift.opened{
-    animation:giftOpen .6s forwards;
-}
-
-@keyframes giftOpen{
-    50%{
-        transform:scale(1.3) rotate(10deg);
-    }
-    100%{
-        transform:scale(.7);
-        opacity:.4;
-    }
-}
-
-.final-message{
+.final{
     display:none;
-    animation:finalShow .8s ease;
 }
 
-.final-message.show{
+.final.show{
     display:block;
 }
 
-@keyframes finalShow{
-    from{
-        opacity:0;
-        transform:scale(.8);
-    }
-    to{
-        opacity:1;
-        transform:scale(1);
-    }
-}
-
-/* ================= CONFETTI ================= */
+/* CONFETTI */
 
 .confetti{
     position:fixed;
-    width:9px;
-    height:14px;
-
     top:-20px;
+    z-index:9999;
 
-    z-index:2000;
     pointer-events:none;
 
-    animation:confettiFall linear forwards;
+    animation:fall linear forwards;
 }
 
-@keyframes confettiFall{
+@keyframes fall{
     to{
         transform:translateY(110vh) rotate(720deg);
         opacity:0;
     }
 }
 
-/* ================= RESPONSIVE ================= */
+/* MOBILE */
 
 @media(max-width:650px){
 
     .page{
-        padding:75px 15px 30px;
+        padding:70px 14px 30px;
     }
 
     .card{
-        padding:28px 18px;
-        border-radius:25px;
+        padding:27px 17px;
     }
 
     .balloons{
@@ -602,15 +418,15 @@ h3{
     }
 
     .balloon{
-        height:130px;
+        height:125px;
     }
 
     .reasons{
         grid-template-columns:repeat(2,1fr);
     }
 
-    .reason-card{
-        height:145px;
+    .reason{
+        height:140px;
     }
 
     .cake{
@@ -621,537 +437,516 @@ h3{
         font-size:100px;
     }
 }
-
-@media(max-width:380px){
-
-    .balloon{
-        height:115px;
-        font-size:30px;
-    }
-
-    .reasons{
-        gap:10px;
-    }
-
-    .reason-card{
-        height:135px;
-    }
-}
 </style>
 </head>
 
 <body>
 
-<!-- ================= FLOATING HEARTS ================= -->
-
-<div class="bg-hearts" id="bgHearts"></div>
-
-<!-- ================= MUSIC BUTTON ================= -->
-
-<button class="music-btn" id="musicBtn" onclick="toggleMusic()">
-    🔇
-</button>
+<div class="bg" id="bg"></div>
 
 
-<!-- ========================================================= -->
-<!-- PAGE 0 : WELCOME -->
-<!-- ========================================================= -->
+<!-- ================================================= -->
+<!-- WELCOME -->
+<!-- ================================================= -->
 
 <section class="page active" id="page0">
 
-    <div class="container">
+<div class="container">
 
-        <div class="big-heart">
-            💗
-        </div>
+    <div class="heart">💗</div>
 
-        <div class="small-title">
-            A LITTLE SURPRISE FOR
-        </div>
+    <div class="small">
+        ᴀ ʟɪᴛᴛʟᴇ ʙɪʀᴛʜᴅᴀʏ ꜱᴜʀᴘʀɪꜱᴇ ꜰᴏʀ
+    </div>
 
-        <h1>Riya</h1>
+    <h1>ᴢᴏʜʀᴀ</h1>
 
-        <p class="subtitle">
-            Hey Riya! 🌸<br>
-            Someone made a little birthday magic for you...
-            <br>
-            Ready to open it? ✨
+    <p class="subtitle">
+        ʜᴇʏ ᴢᴏʜʀᴀ! 🌸<br>
+        ꜱᴏᴍᴇᴏɴᴇ ᴍᴀᴅᴇ ᴀ ʟɪᴛᴛʟᴇ ᴍᴀɢɪᴄ ꜰᴏʀ ʏᴏᴜ... ✨
+        <br><br>
+        ʀᴇᴀᴅʏ ᴛᴏ ᴏᴘᴇɴ ɪᴛ?
+    </p>
+
+    <button class="btn" onclick="begin()">
+        ᴛᴀᴘ ᴛᴏ ʙᴇɢɪɴ ✨
+    </button>
+
+</div>
+
+</section>
+
+
+<!-- ================================================= -->
+<!-- PAGE 1 -->
+<!-- ================================================= -->
+
+<section class="page" id="page1">
+
+<div class="container">
+
+    <div class="small">
+        ᴘᴀɢᴇ 1 ᴏꜰ 5
+    </div>
+
+    <h2>ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ 🎂</h2>
+
+    <div class="card">
+
+        <div class="cake">🎂</div>
+
+        <h3>ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ ᴢᴏʜʀᴀ 💗</h3>
+
+        <p class="message">
+
+            ᴡɪꜱʜɪɴɢ ʏᴏᴜ ᴀ ᴅᴀʏ ꜰᴜʟʟ ᴏꜰ
+            ʜᴀᴘᴘɪɴᴇꜱꜱ, ꜱᴍɪʟᴇꜱ ᴀɴᴅ
+            ʙᴇᴀᴜᴛɪꜰᴜʟ ᴍᴏᴍᴇɴᴛꜱ. 🌸
+
+            <br><br>
+
+            ᴍᴀʏ ʏᴏᴜʀ ʟɪꜰᴇ ᴀʟᴡᴀʏꜱ ʙᴇ
+            ꜰɪʟʟᴇᴅ ᴡɪᴛʜ ᴊᴏʏ,
+            ᴘᴇᴀᴄᴇ, ꜱᴜᴄᴄᴇꜱꜱ
+            ᴀɴᴅ ᴡᴏɴᴅᴇʀꜰᴜʟ ᴍᴇᴍᴏʀɪᴇꜱ. ✨
+
+            <br><br>
+
+            ᴍᴀʏ ᴇᴠᴇʀʏ ɴᴇᴡ ᴅᴀʏ
+            ʙʀɪɴɢ ʏᴏᴜ ꜱᴏᴍᴇᴛʜɪɴɢ
+            ᴛᴏ ꜱᴍɪʟᴇ ᴀʙᴏᴜᴛ. 🌷
+
         </p>
 
-        <button class="btn" onclick="startSurprise()">
-            Tap to Begin ✨
+        <p class="signature">
+            ʜᴀᴠᴇ ᴀ ʙᴇᴀᴜᴛɪꜰᴜʟ ᴅᴀʏ 🌸
+        </p>
+
+    </div>
+
+    <div>
+
+        <button class="btn secondary" onclick="showPage(0)">
+            ← ʜᴏᴍᴇ
+        </button>
+
+        <button class="btn" onclick="showPage(2)">
+            ɴᴇxᴛ → 💕
         </button>
 
     </div>
 
-</section>
-
-
-<!-- ========================================================= -->
-<!-- PAGE 1 : BIRTHDAY -->
-<!-- ========================================================= -->
-
-<section class="page" id="page1">
-
-    <div class="container">
-
-        <div class="small-title">
-            PAGE 1 OF 5
-        </div>
-
-        <h2>Happy Birthday 🎂</h2>
-
-        <div class="card">
-
-            <div class="cake">
-                🎂
-            </div>
-
-            <h3>Happy Birthday Riya 💗</h3>
-
-            <p class="subtitle">
-                Wishing you a beautiful day filled with
-                happiness, smiles and lots of sweet moments. 🌸
-            </p>
-
-            <div class="countdown">
-
-                <div class="time-box">
-                    <strong id="days">00</strong>
-                    <span>DAYS</span>
-                </div>
-
-                <div class="time-box">
-                    <strong id="hours">00</strong>
-                    <span>HOURS</span>
-                </div>
-
-                <div class="time-box">
-                    <strong id="minutes">00</strong>
-                    <span>MINUTES</span>
-                </div>
-
-                <div class="time-box">
-                    <strong id="seconds">00</strong>
-                    <span>SECONDS</span>
-                </div>
-
-            </div>
-
-            <p class="message">
-                May your birthday bring you countless reasons
-                to smile and many beautiful memories to keep. 💕
-                <br><br>
-                Keep smiling, keep shining and always stay happy! 🌷
-            </p>
-
-        </div>
-
-        <div class="navigation">
-
-            <button class="btn secondary" onclick="showPage(0)">
-                ← Home
-            </button>
-
-            <button class="btn" onclick="showPage(2)">
-                Next → 💕
-            </button>
-
-        </div>
-
-    </div>
+</div>
 
 </section>
 
 
-<!-- ========================================================= -->
-<!-- PAGE 2 : WISHES -->
-<!-- ========================================================= -->
+<!-- ================================================= -->
+<!-- PAGE 2 -->
+<!-- ================================================= -->
 
 <section class="page" id="page2">
 
-    <div class="container">
+<div class="container">
 
-        <div class="small-title">
-            PAGE 2 OF 5
-        </div>
+    <div class="small">
+        ᴘᴀɢᴇ 2 ᴏꜰ 5
+    </div>
 
-        <h2>Balloon Wishes 🎈</h2>
+    <h2>ʙᴀʟʟᴏᴏɴ ᴡɪꜱʜᴇꜱ 🎈</h2>
 
-        <p class="subtitle">
-            Tap the balloons and discover some birthday wishes! 💗
-        </p>
+    <p class="subtitle">
+        ᴛᴀᴘ ᴛʜᴇ ʙᴀʟʟᴏᴏɴꜱ ᴀɴᴅ ꜰɪɴᴅ ᴀ ʟɪᴛᴛʟᴇ ᴡɪꜱʜ 💗
+    </p>
 
-        <div class="card">
+    <div class="card">
 
-            <div class="balloons">
+        <div class="balloons">
 
-                <div class="balloon" onclick="popBalloon(this,'May your days always be filled with happiness! 🌸')">
-                    🎈
-                </div>
-
-                <div class="balloon" onclick="popBalloon(this,'May all your beautiful dreams come true! ✨')">
-                    🎈
-                </div>
-
-                <div class="balloon" onclick="popBalloon(this,'Keep smiling because your smile is precious! 😊')">
-                    🎈
-                </div>
-
-                <div class="balloon" onclick="popBalloon(this,'May this year bring you amazing memories! 💕')">
-                    🎈
-                </div>
-
-                <div class="balloon" onclick="popBalloon(this,'Wishing you lots of peace, joy and success! 🌷')">
-                    🎈
-                </div>
-
-                <div class="balloon" onclick="popBalloon(this,'Have the happiest birthday ever! 🎂')">
-                    🎈
-                </div>
-
+            <div class="balloon"
+            onclick="pop(this,'ᴍᴀʏ ʏᴏᴜʀ ᴅᴀʏꜱ ᴀʟᴡᴀʏꜱ ʙᴇ ꜰɪʟʟᴇᴅ ᴡɪᴛʜ ʜᴀᴘᴘɪɴᴇꜱꜱ! 🌸')">
+                🎈
             </div>
 
-            <p id="balloonMessage" class="message">
-                Tap a balloon 🎈
-            </p>
+            <div class="balloon"
+            onclick="pop(this,'ᴍᴀʏ ᴀʟʟ ʏᴏᴜʀ ʙᴇᴀᴜᴛɪꜰᴜʟ ᴅʀᴇᴀᴍꜱ ᴄᴏᴍᴇ ᴛʀᴜᴇ! ✨')">
+                🎈
+            </div>
+
+            <div class="balloon"
+            onclick="pop(this,'ᴋᴇᴇᴘ ꜱᴍɪʟɪɴɢ ᴀɴᴅ ᴀʟᴡᴀʏꜱ ꜱᴛᴀʏ ʜᴀᴘᴘʏ! 😊')">
+                🎈
+            </div>
+
+            <div class="balloon"
+            onclick="pop(this,'ᴍᴀʏ ᴛʜɪꜱ ʏᴇᴀʀ ʙʀɪɴɢ ʏᴏᴜ ᴀᴍᴀᴢɪɴɢ ᴍᴇᴍᴏʀɪᴇꜱ! 💕')">
+                🎈
+            </div>
+
+            <div class="balloon"
+            onclick="pop(this,'ᴡɪꜱʜɪɴɢ ʏᴏᴜ ʟᴏᴛꜱ ᴏꜰ ᴘᴇᴀᴄᴇ, ᴊᴏʏ ᴀɴᴅ ꜱᴜᴄᴄᴇꜱꜱ! 🌷')">
+                🎈
+            </div>
+
+            <div class="balloon"
+            onclick="pop(this,'ʜᴀᴠᴇ ᴛʜᴇ ʜᴀᴘᴘɪᴇꜱᴛ ʙɪʀᴛʜᴅᴀʏ ᴇᴠᴇʀ! 🎂')">
+                🎈
+            </div>
 
         </div>
 
-        <div class="navigation">
-
-            <button class="btn secondary" onclick="showPage(1)">
-                ← Birthday
-            </button>
-
-            <button class="btn" onclick="showPage(3)">
-                Next → 💌
-            </button>
-
-        </div>
+        <p class="message" id="wish">
+            ᴛᴀᴘ ᴀ ʙᴀʟʟᴏᴏɴ 🎈
+        </p>
 
     </div>
+
+    <div>
+
+        <button class="btn secondary" onclick="showPage(1)">
+            ← ʙɪʀᴛʜᴅᴀʏ
+        </button>
+
+        <button class="btn" onclick="showPage(3)">
+            ɴᴇxᴛ → 💌
+        </button>
+
+    </div>
+
+</div>
 
 </section>
 
 
-<!-- ========================================================= -->
-<!-- PAGE 3 : LETTER -->
-<!-- ========================================================= -->
+<!-- ================================================= -->
+<!-- PAGE 3 -->
+<!-- ================================================= -->
 
 <section class="page" id="page3">
 
-    <div class="container">
+<div class="container">
 
-        <div class="small-title">
-            PAGE 3 OF 5
+    <div class="small">
+        ᴘᴀɢᴇ 3 ᴏꜰ 5
+    </div>
+
+    <h2>ᴀ ʟɪᴛᴛʟᴇ ʟᴇᴛᴛᴇʀ 💌</h2>
+
+    <p class="subtitle">
+        ᴛʜᴇʀᴇ'ꜱ ꜱᴏᴍᴇᴛʜɪɴɢ ɪɴꜱɪᴅᴇ ᴛʜɪꜱ ᴇɴᴠᴇʟᴏᴘᴇ...
+    </p>
+
+    <div class="card">
+
+        <div class="envelope" onclick="openLetter()" id="envelope">
+            💌
         </div>
 
-        <h2>A Little Letter 💌</h2>
+        <div class="letter" id="letter">
 
-        <p class="subtitle">
-            There's something inside this envelope for you...
-        </p>
+            <h3>ᴅᴇᴀʀ ᴢᴏʜʀᴀ 🌷</h3>
 
-        <div class="card">
+            <br>
 
-            <div class="envelope" id="envelope" onclick="openLetter()">
+            <p>
+                ᴡɪꜱʜɪɴɢ ʏᴏᴜ ᴀ ᴠᴇʀʏ
+                ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ! 🎂
+            </p>
 
-                <div class="envelope-content">
-                    💌
-                </div>
+            <br>
 
+            <p>
+                ɪ ʜᴏᴘᴇ ᴛʜɪꜱ ʟɪᴛᴛʟᴇ ꜱᴜʀᴘʀɪꜱᴇ
+                ᴍᴀᴋᴇꜱ ʏᴏᴜʀ ᴅᴀʏ
+                ᴀ ʟɪᴛᴛʟᴇ ʙʀɪɢʜᴛᴇʀ
+                ᴀɴᴅ ɢɪᴠᴇꜱ ʏᴏᴜ
+                ᴀ ʀᴇᴀꜱᴏɴ ᴛᴏ ꜱᴍɪʟᴇ. 💗
+            </p>
+
+            <br>
+
+            <p>
+                ᴍᴀʏ ᴛʜᴇ ᴄᴏᴍɪɴɢ ʏᴇᴀʀ
+                ʙᴇ ꜰᴜʟʟ ᴏꜰ
+                ɢᴏᴏᴅ ᴍᴏᴍᴇɴᴛꜱ,
+                ɴᴇᴡ ᴇxᴘᴇʀɪᴇɴᴄᴇꜱ,
+                ʜᴀᴘᴘɪɴᴇꜱꜱ
+                ᴀɴᴅ ꜱᴜᴄᴄᴇꜱꜱ. ✨
+            </p>
+
+            <br>
+
+            <p>
+                ᴀʟᴡᴀʏꜱ ᴋᴇᴇᴘ ꜱᴍɪʟɪɴɢ,
+                ᴋᴇᴇᴘ ʙᴇɪɴɢ ᴡᴏɴᴅᴇʀꜰᴜʟ
+                ᴀɴᴅ ᴇɴᴊᴏʏ
+                ᴇᴠᴇʀʏ ʙᴇᴀᴜᴛɪꜰᴜʟ ᴍᴏᴍᴇɴᴛ. 🌸
+            </p>
+
+            <br>
+
+            <p>
+                ʜᴀᴠᴇ ᴀɴ ᴀᴍᴀᴢɪɴɢ ʙɪʀᴛʜᴅᴀʏ
+                ᴀɴᴅ ᴀ ᴡᴏɴᴅᴇʀꜰᴜʟ
+                ʏᴇᴀʀ ᴀʜᴇᴀᴅ! 💕
+            </p>
+
+            <div class="signature">
+                ᴡɪᴛʜ ʟᴏᴛꜱ ᴏꜰ ɢᴏᴏᴅ ᴡɪꜱʜᴇꜱ 🌷
             </div>
-
-            <div class="letter" id="letter">
-
-                <h3>Dear Riya 🌷</h3>
-
-                <p>
-                    Wishing you a very happy birthday! 🎂
-                </p>
-
-                <p>
-                    I hope this little surprise makes your day
-                    a little brighter and gives you a reason to smile.
-                </p>
-
-                <p>
-                    May the coming year be full of good moments,
-                    new experiences, happiness and success.
-                </p>
-
-                <p>
-                    Always keep being the wonderful person you are,
-                    and don't forget to enjoy all the little moments
-                    that make life special. ✨
-                </p>
-
-                <p>
-                    Have an amazing birthday and a beautiful year ahead! 💗
-                </p>
-
-                <div class="signature">
-                    With lots of good wishes 🌸
-                </div>
-
-            </div>
-
-        </div>
-
-        <div class="navigation">
-
-            <button class="btn secondary" onclick="showPage(2)">
-                ← Wishes
-            </button>
-
-            <button class="btn" onclick="showPage(4)">
-                Next → 🌷
-            </button>
 
         </div>
 
     </div>
 
+    <div>
+
+        <button class="btn secondary" onclick="showPage(2)">
+            ← ᴡɪꜱʜᴇꜱ
+        </button>
+
+        <button class="btn" onclick="showPage(4)">
+            ɴᴇxᴛ → 🌸
+        </button>
+
+    </div>
+
+</div>
+
 </section>
 
 
-<!-- ========================================================= -->
-<!-- PAGE 4 : REASONS -->
-<!-- ========================================================= -->
+<!-- ================================================= -->
+<!-- PAGE 4 -->
+<!-- ================================================= -->
 
 <section class="page" id="page4">
 
-    <div class="container">
+<div class="container">
 
-        <div class="small-title">
-            PAGE 4 OF 5
-        </div>
+    <div class="small">
+        ᴘᴀɢᴇ 4 ᴏꜰ 5
+    </div>
 
-        <h2>Little Reasons 🌸</h2>
+    <h2>ʟɪᴛᴛʟᴇ ᴡɪꜱʜᴇꜱ 🌸</h2>
 
-        <p class="subtitle">
-            Tap each card to reveal a little message. 💕
-        </p>
+    <p class="subtitle">
+        ᴛᴀᴘ ᴇᴀᴄʜ ᴄᴀʀᴅ ᴛᴏ ʀᴇᴠᴇᴀʟ ᴀ ᴍᴇꜱꜱᴀɢᴇ 💕
+    </p>
 
-        <div class="card">
+    <div class="card">
 
-            <div class="reasons">
+        <div class="reasons">
 
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            🌸
-                        </div>
-
-                        <div class="reason-back">
-                            You deserve lots of happiness and beautiful moments.
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">🌸</div>
+                    <div class="back">
+                        ʏᴏᴜ ᴅᴇꜱᴇʀᴠᴇ
+                        ʟᴏᴛꜱ ᴏꜰ
+                        ʜᴀᴘᴘɪɴᴇꜱꜱ
+                        ᴀɴᴅ
+                        ʙᴇᴀᴜᴛɪꜰᴜʟ
+                        ᴍᴏᴍᴇɴᴛꜱ.
                     </div>
                 </div>
+            </div>
 
-
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            😊
-                        </div>
-
-                        <div class="reason-back">
-                            Your smile can make an ordinary moment feel special.
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">😊</div>
+                    <div class="back">
+                        ᴋᴇᴇᴘ
+                        ꜱᴍɪʟɪɴɢ
+                        ʙᴇᴄᴀᴜꜱᴇ
+                        ʏᴏᴜʀ ꜱᴍɪʟᴇ
+                        ɪꜱ
+                        ᴘʀᴇᴄɪᴏᴜꜱ.
                     </div>
                 </div>
+            </div>
 
-
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            ✨
-                        </div>
-
-                        <div class="reason-back">
-                            You bring a positive and happy vibe around you.
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">✨</div>
+                    <div class="back">
+                        ᴍᴀʏ ʏᴏᴜ
+                        ᴀʟᴡᴀʏꜱ
+                        ʜᴀᴠᴇ
+                        ɢᴏᴏᴅ
+                        ᴠɪʙᴇꜱ
+                        ᴀʀᴏᴜɴᴅ ʏᴏᴜ.
                     </div>
                 </div>
+            </div>
 
-
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            🌷
-                        </div>
-
-                        <div class="reason-back">
-                            You deserve a year full of peaceful and happy days.
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">🌷</div>
+                    <div class="back">
+                        ᴍᴀʏ ʏᴏᴜʀ
+                        ʏᴇᴀʀ ʙᴇ
+                        ꜰᴜʟʟ ᴏꜰ
+                        ᴘᴇᴀᴄᴇ
+                        ᴀɴᴅ
+                        ᴊᴏʏ.
                     </div>
                 </div>
+            </div>
 
-
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            💫
-                        </div>
-
-                        <div class="reason-back">
-                            Keep believing in yourself and your dreams.
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">💫</div>
+                    <div class="back">
+                        ᴋᴇᴇᴘ
+                        ʙᴇʟɪᴇᴠɪɴɢ
+                        ɪɴ
+                        ʏᴏᴜʀꜱᴇʟꜰ
+                        ᴀɴᴅ
+                        ʏᴏᴜʀ
+                        ᴅʀᴇᴀᴍꜱ.
                     </div>
                 </div>
+            </div>
 
-
-                <div class="reason-card" onclick="flipCard(this)">
-                    <div class="reason-inner">
-
-                        <div class="reason-front">
-                            💗
-                        </div>
-
-                        <div class="reason-back">
-                            Because today is your special day and you deserve to celebrate!
-                        </div>
-
+            <div class="reason" onclick="flip(this)">
+                <div class="reason-inner">
+                    <div class="front">💗</div>
+                    <div class="back">
+                        ᴛᴏᴅᴀʏ ɪꜱ
+                        ʏᴏᴜʀ
+                        ꜱᴘᴇᴄɪᴀʟ ᴅᴀʏ,
+                        ꜱᴏ
+                        ᴇɴᴊᴏʏ ɪᴛ! 🎉
                     </div>
                 </div>
-
             </div>
 
         </div>
 
-        <div class="navigation">
+    </div>
 
-            <button class="btn secondary" onclick="showPage(3)">
-                ← Letter
-            </button>
+    <div>
 
-            <button class="btn" onclick="showPage(5)">
-                Final Surprise → 🎁
-            </button>
+        <button class="btn secondary" onclick="showPage(3)">
+            ← ʟᴇᴛᴛᴇʀ
+        </button>
 
-        </div>
+        <button class="btn" onclick="showPage(5)">
+            ꜰɪɴᴀʟ ꜱᴜʀᴘʀɪꜱᴇ → 🎁
+        </button>
 
     </div>
+
+</div>
 
 </section>
 
 
-<!-- ========================================================= -->
-<!-- PAGE 5 : FINAL SURPRISE -->
-<!-- ========================================================= -->
+<!-- ================================================= -->
+<!-- PAGE 5 -->
+<!-- ================================================= -->
 
 <section class="page" id="page5">
 
-    <div class="container">
+<div class="container">
 
-        <div class="small-title">
-            PAGE 5 OF 5
+    <div class="small">
+        ᴘᴀɢᴇ 5 ᴏꜰ 5
+    </div>
+
+    <h2>ᴏɴᴇ ʟᴀꜱᴛ ꜱᴜʀᴘʀɪꜱᴇ 🎁</h2>
+
+    <div class="card">
+
+        <p class="subtitle">
+            ʏᴏᴜ ᴍᴀᴅᴇ ɪᴛ ᴛɪʟʟ ᴛʜᴇ ᴇɴᴅ! 💗
+            <br>
+            ɴᴏᴡ ᴛᴀᴘ ᴛʜᴇ ɢɪꜰᴛ...
+        </p>
+
+        <div
+            class="gift"
+            id="gift"
+            onclick="openGift()"
+        >
+            🎁
         </div>
 
-        <h2>One Last Surprise 🎁</h2>
+        <div class="final" id="final">
 
-        <div class="card">
+            <h2>ꜱᴛᴀʏ ʜᴀᴘᴘʏ, ᴢᴏʜʀᴀ! 💕</h2>
 
-            <p class="subtitle">
-                You made it till the end! 💗
-                <br>
-                Now tap the gift...
+            <p class="message">
+
+                ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ ᴏɴᴄᴇ ᴀɢᴀɪɴ! 🎂✨
+
+                <br><br>
+
+                ᴍᴀʏ ʏᴏᴜʀ ʟɪꜰᴇ ᴀʟᴡᴀʏꜱ
+                ʜᴀᴠᴇ ʙᴇᴀᴜᴛɪꜰᴜʟ
+                ᴍᴇᴍᴏʀɪᴇꜱ,
+                ɢᴇɴᴜɪɴᴇ ꜱᴍɪʟᴇꜱ,
+                ᴘᴇᴀᴄᴇꜰᴜʟ ᴍᴏᴍᴇɴᴛꜱ
+                ᴀɴᴅ ʟᴏᴛꜱ ᴏꜰ
+                ʀᴇᴀꜱᴏɴꜱ ᴛᴏ
+                ᴄᴇʟᴇʙʀᴀᴛᴇ. 🌸
+
+                <br><br>
+
+                ᴋᴇᴇᴘ ꜱᴍɪʟɪɴɢ,
+                ᴋᴇᴇᴘ ꜱʜɪɴɪɴɢ
+                ᴀɴᴅ ᴀʟᴡᴀʏꜱ
+                ꜱᴛᴀʏ ʜᴀᴘᴘʏ! 💗
+
             </p>
 
-            <div
-                class="gift"
-                id="gift"
-                onclick="openGift()"
-            >
-                🎁
+            <div class="signature">
+                ʜᴀᴠᴇ ᴀ ᴡᴏɴᴅᴇʀꜰᴜʟ ʙɪʀᴛʜᴅᴀʏ! 🎉
             </div>
 
-            <div class="final-message" id="finalMessage">
+            <br>
 
-                <h2>Stay Happy, Riya! 💕</h2>
-
-                <p class="message">
-
-                    Happy Birthday once again! 🎂✨
-
-                    <br><br>
-
-                    May your life always have
-                    beautiful memories,
-                    genuine smiles,
-                    peaceful moments
-                    and lots of reasons to celebrate.
-
-                    <br><br>
-
-                    Keep smiling and keep shining! 🌸
-
-                </p>
-
-                <div class="signature">
-                    Have a wonderful birthday! 🎉
-                </div>
-
-                <br>
-
-                <button class="btn" onclick="celebrate()">
-                    Celebrate 🎉
-                </button>
-
-                <button class="btn secondary" onclick="shareWebsite()">
-                    Share 💌
-                </button>
-
-            </div>
-
-        </div>
-
-        <div class="navigation">
-
-            <button class="btn secondary" onclick="showPage(4)">
-                ← Reasons
+            <button class="btn" onclick="celebrate()">
+                ᴄᴇʟᴇʙʀᴀᴛᴇ 🎉
             </button>
 
-            <button class="btn" onclick="showPage(0)">
-                Replay 🔄
+            <button class="btn secondary" onclick="sharePage()">
+                ꜱʜᴀʀᴇ 💌
             </button>
 
         </div>
 
     </div>
+
+    <div>
+
+        <button class="btn secondary" onclick="showPage(4)">
+            ← ʀᴇᴛᴜʀɴ
+        </button>
+
+        <button class="btn" onclick="showPage(0)">
+            ʀᴇᴘʟᴀʏ 🔄
+        </button>
+
+    </div>
+
+</div>
 
 </section>
 
 
 <script>
 
-/* =========================================================
-   PAGE NAVIGATION
-========================================================= */
+/* PAGE NAVIGATION */
 
-function showPage(number){
+function showPage(n){
 
-    document.querySelectorAll('.page').forEach(page=>{
-        page.classList.remove('active');
-    });
+    document.querySelectorAll('.page')
+    .forEach(p=>p.classList.remove('active'));
 
-    const page = document.getElementById('page' + number);
-
-    if(page){
-        page.classList.add('active');
-    }
+    document.getElementById('page'+n)
+    .classList.add('active');
 
     window.scrollTo({
         top:0,
@@ -1160,11 +955,106 @@ function showPage(number){
 }
 
 
-/* =========================================================
-   START SURPRISE + MUSIC
-========================================================= */
+/* MUSIC */
 
-function startSurprise(){
+let audioCtx=null;
+let musicStarted=false;
+let musicTimer=null;
+let note=0;
+
+const melody=[
+    523.25,
+    659.25,
+    783.99,
+    659.25,
+    587.33,
+    698.46,
+    880,
+    698.46,
+    523.25,
+    659.25,
+    783.99,
+    987.77,
+    880,
+    783.99,
+    659.25,
+    523.25
+];
+
+function startMusic(){
+
+    if(musicStarted) return;
+
+    try{
+
+        audioCtx=
+        new(window.AudioContext ||
+        window.webkitAudioContext)();
+
+        musicStarted=true;
+
+        playNote();
+
+    }catch(error){
+
+        console.log(error);
+
+    }
+}
+
+function playNote(){
+
+    if(!musicStarted) return;
+
+    const osc=
+    audioCtx.createOscillator();
+
+    const gain=
+    audioCtx.createGain();
+
+    osc.type='sine';
+
+    osc.frequency.value=
+    melody[note];
+
+    gain.gain.setValueAtTime(
+        0,
+        audioCtx.currentTime
+    );
+
+    gain.gain.linearRampToValueAtTime(
+        .07,
+        audioCtx.currentTime+.03
+    );
+
+    gain.gain.linearRampToValueAtTime(
+        0,
+        audioCtx.currentTime+.43
+    );
+
+    osc.connect(gain);
+    gain.connect(audioCtx.destination);
+
+    osc.start();
+
+    osc.stop(
+        audioCtx.currentTime+.45
+    );
+
+    note++;
+
+    if(note>=melody.length){
+        note=0;
+    }
+
+    musicTimer=
+    setTimeout(playNote,470);
+}
+
+
+/* START */
+
+function begin(){
 
     startMusic();
 
@@ -1172,156 +1062,12 @@ function startSurprise(){
 }
 
 
-/* =========================================================
-   GENERATED CUTE MUSIC
-   No MP3 required
-========================================================= */
+/* FLOATING HEARTS */
 
-let audioContext = null;
-let musicTimer = null;
-let musicPlaying = false;
+const bg=
+document.getElementById('bg');
 
-let noteIndex = 0;
-
-const melody = [
-    523.25,
-    659.25,
-    783.99,
-    659.25,
-
-    587.33,
-    698.46,
-    880.00,
-    698.46,
-
-    523.25,
-    659.25,
-    783.99,
-    987.77,
-
-    880.00,
-    783.99,
-    659.25,
-    523.25
-];
-
-
-function startMusic(){
-
-    if(musicPlaying) return;
-
-    try{
-
-        if(!audioContext){
-
-            audioContext =
-                new (window.AudioContext || window.webkitAudioContext)();
-
-        }
-
-        if(audioContext.state === 'suspended'){
-            audioContext.resume();
-        }
-
-        musicPlaying = true;
-
-        document.getElementById('musicBtn').innerHTML = "🎵";
-
-        playNextNote();
-
-    }catch(error){
-
-        console.log("Music unavailable:",error);
-
-    }
-}
-
-
-function playNextNote(){
-
-    if(!musicPlaying) return;
-
-    const frequency = melody[noteIndex];
-
-    noteIndex++;
-
-    if(noteIndex >= melody.length){
-        noteIndex = 0;
-    }
-
-    const oscillator = audioContext.createOscillator();
-    const gain = audioContext.createGain();
-
-    oscillator.type = "sine";
-
-    oscillator.frequency.setValueAtTime(
-        frequency,
-        audioContext.currentTime
-    );
-
-    gain.gain.setValueAtTime(
-        0,
-        audioContext.currentTime
-    );
-
-    gain.gain.linearRampToValueAtTime(
-        0.08,
-        audioContext.currentTime + 0.03
-    );
-
-    gain.gain.linearRampToValueAtTime(
-        0,
-        audioContext.currentTime + 0.42
-    );
-
-    oscillator.connect(gain);
-    gain.connect(audioContext.destination);
-
-    oscillator.start();
-
-    oscillator.stop(
-        audioContext.currentTime + 0.45
-    );
-
-    musicTimer = setTimeout(
-        playNextNote,
-        470
-    );
-}
-
-
-function stopMusic(){
-
-    musicPlaying = false;
-
-    clearTimeout(musicTimer);
-
-    document.getElementById('musicBtn').innerHTML = "🔇";
-}
-
-
-function toggleMusic(){
-
-    if(musicPlaying){
-
-        stopMusic();
-
-    }else{
-
-        startMusic();
-
-    }
-}
-
-
-/* =========================================================
-   FLOATING HEARTS
-========================================================= */
-
-const heartContainer =
-    document.getElementById('bgHearts');
-
-const heartSymbols = [
+const symbols=[
     '💗',
     '💕',
     '💖',
@@ -1330,235 +1076,104 @@ const heartSymbols = [
     '💞'
 ];
 
+function createFloat(){
 
-function createHeart(){
+    const el=
+    document.createElement('div');
 
-    const heart =
-        document.createElement('div');
+    el.className='float';
 
-    heart.className = 'heart';
+    el.innerText=
+    symbols[
+        Math.floor(
+            Math.random()*symbols.length
+        )
+    ];
 
-    heart.innerHTML =
-        heartSymbols[
-            Math.floor(
-                Math.random() * heartSymbols.length
-            )
-        ];
+    el.style.left=
+    Math.random()*100+'%';
 
-    heart.style.left =
-        Math.random() * 100 + '%';
+    el.style.fontSize=
+    (12+Math.random()*18)+'px';
 
-    heart.style.fontSize =
-        (12 + Math.random() * 20) + 'px';
+    el.style.animationDuration=
+    (7+Math.random()*7)+'s';
 
-    heart.style.animationDuration =
-        (7 + Math.random() * 7) + 's';
-
-    heart.style.animationDelay =
-        Math.random() * 3 + 's';
-
-    heartContainer.appendChild(heart);
+    bg.appendChild(el);
 
     setTimeout(()=>{
-        heart.remove();
+        el.remove();
     },15000);
 }
 
-
-setInterval(createHeart,700);
-
-
-/* =========================================================
-   COUNTDOWN
-========================================================= */
-
-/*
-   CHANGE THESE TWO NUMBERS IF NEEDED.
-
-   Example:
-   January 15  -> month = 1, day = 15
-   December 31 -> month = 12, day = 31
-*/
-
-const BIRTHDAY_MONTH = 12;
-const BIRTHDAY_DAY = 31;
+setInterval(createFloat,700);
 
 
-function getNextBirthday(){
+/* BALLOONS */
 
-    const now = new Date();
+function pop(el,text){
 
-    let year = now.getFullYear();
-
-    let birthday =
-        new Date(
-            year,
-            BIRTHDAY_MONTH - 1,
-            BIRTHDAY_DAY,
-            0,
-            0,
-            0
-        );
-
-    if(birthday <= now){
-
-        birthday =
-            new Date(
-                year + 1,
-                BIRTHDAY_MONTH - 1,
-                BIRTHDAY_DAY,
-                0,
-                0,
-                0
-            );
-
-    }
-
-    return birthday;
-}
-
-
-function updateCountdown(){
-
-    const now = new Date();
-
-    const birthday =
-        getNextBirthday();
-
-    const difference =
-        birthday - now;
-
-    if(difference <= 0) return;
-
-    const days =
-        Math.floor(
-            difference / (1000 * 60 * 60 * 24)
-        );
-
-    const hours =
-        Math.floor(
-            (difference / (1000 * 60 * 60)) % 24
-        );
-
-    const minutes =
-        Math.floor(
-            (difference / (1000 * 60)) % 60
-        );
-
-    const seconds =
-        Math.floor(
-            (difference / 1000) % 60
-        );
-
-    document.getElementById('days').innerText =
-        String(days).padStart(2,'0');
-
-    document.getElementById('hours').innerText =
-        String(hours).padStart(2,'0');
-
-    document.getElementById('minutes').innerText =
-        String(minutes).padStart(2,'0');
-
-    document.getElementById('seconds').innerText =
-        String(seconds).padStart(2,'0');
-}
-
-
-updateCountdown();
-
-setInterval(updateCountdown,1000);
-
-
-/* =========================================================
-   BALLOONS
-========================================================= */
-
-function popBalloon(balloon,message){
-
-    if(balloon.classList.contains('popped')){
+    if(el.classList.contains('popped'))
         return;
-    }
 
-    balloon.classList.add('popped');
+    el.classList.add('popped');
 
-    document.getElementById(
-        'balloonMessage'
-    ).innerText = message;
+    document.getElementById('wish')
+    .innerText=text;
 
-    createSmallConfetti(
-        balloon.getBoundingClientRect().left +
-        balloon.offsetWidth / 2,
-
-        balloon.getBoundingClientRect().top
-    );
+    miniConfetti();
 }
 
 
-/* =========================================================
-   LETTER
-========================================================= */
+/* LETTER */
 
 function openLetter(){
 
-    const envelope =
-        document.getElementById('envelope');
+    document.getElementById('letter')
+    .classList.add('show');
 
-    const letter =
-        document.getElementById('letter');
-
-    envelope.classList.add('open');
-
-    letter.classList.add('show');
-
+    document.getElementById('envelope')
+    .style.transform='scale(.95)';
 }
 
 
-/* =========================================================
-   REASON CARDS
-========================================================= */
+/* REASON CARDS */
 
-function flipCard(card){
+function flip(card){
 
     card.classList.toggle('flipped');
 
 }
 
 
-/* =========================================================
-   FINAL GIFT
-========================================================= */
+/* GIFT */
 
-let giftOpened = false;
-
+let opened=false;
 
 function openGift(){
 
-    if(giftOpened) return;
+    if(opened) return;
 
-    giftOpened = true;
+    opened=true;
 
-    const gift =
-        document.getElementById('gift');
+    document.getElementById('gift')
+    .style.transform='scale(.5)';
 
-    const finalMessage =
-        document.getElementById('finalMessage');
-
-    gift.classList.add('opened');
+    document.getElementById('gift')
+    .style.opacity='0';
 
     setTimeout(()=>{
 
-        finalMessage.classList.add('show');
+        document.getElementById('final')
+        .classList.add('show');
 
         celebrate();
 
     },500);
-
 }
 
 
-/* =========================================================
-   CONFETTI
-========================================================= */
+/* CONFETTI */
 
 function celebrate(){
 
@@ -1566,124 +1181,98 @@ function celebrate(){
 
         setTimeout(()=>{
 
-            const piece =
-                document.createElement('div');
+            const c=
+            document.createElement('div');
 
-            piece.className =
-                'confetti';
+            c.className='confetti';
 
-            piece.innerHTML =
-                ['💗','💕','✨','🌸','🎉','💖']
-                [Math.floor(Math.random()*6)];
+            c.innerText=
+            ['💗','💕','✨','🌸','🎉','💖']
+            [Math.floor(Math.random()*6)];
 
-            piece.style.left =
-                Math.random()*100 + 'vw';
+            c.style.left=
+            Math.random()*100+'vw';
 
-            piece.style.fontSize =
-                (10 + Math.random()*15) + 'px';
+            c.style.fontSize=
+            (10+Math.random()*16)+'px';
 
-            piece.style.animationDuration =
-                (2 + Math.random()*3) + 's';
+            c.style.animationDuration=
+            (2+Math.random()*3)+'s';
 
-            document.body.appendChild(piece);
+            document.body.appendChild(c);
 
             setTimeout(()=>{
-                piece.remove();
+                c.remove();
             },5000);
 
         },i*20);
 
     }
-
 }
 
 
-/* =========================================================
-   SMALL CONFETTI
-========================================================= */
-
-function createSmallConfetti(x,y){
+function miniConfetti(){
 
     for(let i=0;i<15;i++){
 
-        const piece =
+        setTimeout(()=>{
+
+            const c=
             document.createElement('div');
 
-        piece.className =
-            'confetti';
+            c.className='confetti';
 
-        piece.innerHTML =
+            c.innerText=
             ['💗','✨','🌸','💕']
             [Math.floor(Math.random()*4)];
 
-        piece.style.left =
-            x + 'px';
+            c.style.left=
+            Math.random()*100+'vw';
 
-        piece.style.top =
-            y + 'px';
+            c.style.fontSize='16px';
 
-        piece.style.animationDuration =
-            (1 + Math.random()*1.5) + 's';
+            c.style.animationDuration='1.5s';
 
-        document.body.appendChild(piece);
+            document.body.appendChild(c);
 
-        setTimeout(()=>{
-            piece.remove();
-        },2500);
+            setTimeout(()=>{
+                c.remove();
+            },2000);
+
+        },i*30);
 
     }
-
 }
 
 
-/* =========================================================
-   SHARE
-========================================================= */
+/* SHARE */
 
-function shareWebsite(){
+function sharePage(){
 
-    const url =
-        window.location.href;
+    const url=
+    window.location.href;
 
-    const text =
-        "🎂 Happy Birthday Riya! 💗✨";
+    const text=
+    '🎂 ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ ᴢᴏʜʀᴀ! 💗✨';
 
     if(navigator.share){
 
         navigator.share({
-            title:"Happy Birthday Riya 💗",
+            title:'ʜᴀᴘᴘʏ ʙɪʀᴛʜᴅᴀʏ ᴢᴏʜʀᴀ 💗',
             text:text,
             url:url
-        }).catch(()=>{});
+        });
 
     }else{
 
-        const whatsapp =
-            "https://wa.me/?text=" +
-            encodeURIComponent(
-                text + "\n" + url
-            );
-
         window.open(
-            whatsapp,
-            "_blank"
+            'https://wa.me/?text='+
+            encodeURIComponent(text+'\n'+url),
+            '_blank'
         );
 
     }
-
 }
-
-
-/* =========================================================
-   PREVENT ACCIDENTAL TEXT SELECTION
-========================================================= */
-
-document.addEventListener(
-    'contextmenu',
-    function(e){
-        // Website stays normal; no restriction.
-    }
-);
 
 </script>
 
