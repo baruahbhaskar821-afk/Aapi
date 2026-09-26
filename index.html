@@ -1,0 +1,1691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Riya 💗</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    color:#6b3650;
+
+    background:
+        radial-gradient(circle at 20% 20%, #fff7fb 0%, transparent 30%),
+        radial-gradient(circle at 80% 80%, #ffe0ee 0%, transparent 35%),
+        linear-gradient(135deg,#ffd9e8,#fff0f6,#ffdce9);
+}
+
+/* ================= BACKGROUND ================= */
+
+.bg-hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    animation:floatHeart linear infinite;
+    opacity:.6;
+}
+
+@keyframes floatHeart{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    15%{
+        opacity:.7;
+    }
+    100%{
+        transform:translateY(-110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ================= MUSIC ================= */
+
+.music-btn{
+    position:fixed;
+    top:18px;
+    right:18px;
+    z-index:1000;
+
+    border:none;
+    background:rgba(255,255,255,.85);
+    color:#d85d8a;
+
+    width:48px;
+    height:48px;
+    border-radius:50%;
+
+    font-size:20px;
+    cursor:pointer;
+
+    box-shadow:0 8px 25px rgba(120,50,80,.15);
+
+    transition:.3s;
+}
+
+.music-btn:hover{
+    transform:scale(1.08);
+}
+
+/* ================= PAGE ================= */
+
+.page{
+    display:none;
+    min-height:100vh;
+
+    padding:70px 20px 40px;
+
+    position:relative;
+    z-index:1;
+
+    align-items:center;
+    justify-content:center;
+}
+
+.page.active{
+    display:flex;
+}
+
+.container{
+    width:100%;
+    max-width:900px;
+    text-align:center;
+}
+
+/* ================= TEXT ================= */
+
+.small-title{
+    font-size:13px;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    color:#c86b91;
+    margin-bottom:12px;
+}
+
+h1{
+    font-family:'Dancing Script',cursive;
+    font-size:clamp(55px,13vw,100px);
+    color:#bd4e7b;
+    line-height:1;
+    margin-bottom:15px;
+}
+
+h2{
+    font-family:'Dancing Script',cursive;
+    font-size:clamp(38px,9vw,65px);
+    color:#bd4e7b;
+    margin-bottom:15px;
+}
+
+h3{
+    font-family:'Dancing Script',cursive;
+    font-size:34px;
+    color:#bd4e7b;
+}
+
+.subtitle{
+    font-size:15px;
+    color:#8a5269;
+    line-height:1.8;
+    max-width:600px;
+    margin:0 auto 25px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+    background:rgba(255,255,255,.72);
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.8);
+    border-radius:30px;
+
+    padding:35px 25px;
+
+    box-shadow:
+        0 20px 60px rgba(145,60,95,.13),
+        inset 0 1px rgba(255,255,255,.8);
+
+    margin:auto;
+    max-width:700px;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    border:none;
+    outline:none;
+
+    padding:14px 25px;
+    margin:7px;
+
+    border-radius:50px;
+
+    font-family:'Poppins',sans-serif;
+    font-weight:600;
+    font-size:14px;
+
+    color:white;
+    background:linear-gradient(135deg,#e875a2,#c94f7e);
+
+    box-shadow:0 10px 25px rgba(201,79,126,.25);
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px) scale(1.02);
+    box-shadow:0 15px 30px rgba(201,79,126,.3);
+}
+
+.btn.secondary{
+    color:#bd4e7b;
+    background:white;
+}
+
+.navigation{
+    margin-top:25px;
+}
+
+/* ================= WELCOME ================= */
+
+.big-heart{
+    width:120px;
+    height:120px;
+
+    margin:0 auto 25px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:65px;
+
+    background:rgba(255,255,255,.65);
+    border-radius:50%;
+
+    box-shadow:0 20px 45px rgba(200,80,120,.18);
+
+    animation:heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+}
+
+/* ================= CAKE ================= */
+
+.cake{
+    font-size:105px;
+    margin:10px 0 20px;
+
+    animation:cakeFloat 3s ease-in-out infinite;
+}
+
+@keyframes cakeFloat{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-8px);}
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+
+    margin:25px 0;
+}
+
+.time-box{
+    min-width:75px;
+    padding:12px;
+
+    background:white;
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(130,60,90,.1);
+}
+
+.time-box strong{
+    display:block;
+    font-size:23px;
+    color:#c55482;
+}
+
+.time-box span{
+    font-size:10px;
+    color:#9b6a7e;
+}
+
+/* ================= MESSAGE ================= */
+
+.message{
+    line-height:2;
+    font-size:15px;
+    color:#765164;
+    margin:20px auto;
+    max-width:600px;
+}
+
+.signature{
+    font-family:'Dancing Script',cursive;
+    font-size:30px;
+    color:#c65382;
+    margin-top:20px;
+}
+
+/* ================= BALLOONS ================= */
+
+.balloons{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+
+    max-width:650px;
+    margin:30px auto;
+}
+
+.balloon{
+    height:150px;
+
+    border-radius:50% 50% 45% 45%;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:38px;
+
+    cursor:pointer;
+
+    background:linear-gradient(135deg,#ffb4d0,#f07da8);
+
+    box-shadow:
+        inset -10px -15px 20px rgba(170,50,100,.12),
+        0 10px 25px rgba(170,70,110,.12);
+
+    transition:.3s;
+}
+
+.balloon:nth-child(2){
+    background:linear-gradient(135deg,#ffd0df,#ff9fc1);
+}
+
+.balloon:nth-child(3){
+    background:linear-gradient(135deg,#ffc1d8,#ee83ad);
+}
+
+.balloon:nth-child(4){
+    background:linear-gradient(135deg,#ffb8d4,#ff8db7);
+}
+
+.balloon:nth-child(5){
+    background:linear-gradient(135deg,#ffd6e5,#ffabc8);
+}
+
+.balloon:nth-child(6){
+    background:linear-gradient(135deg,#ffc0d8,#ed7da9);
+}
+
+.balloon:hover{
+    transform:translateY(-8px) scale(1.04);
+}
+
+.balloon.popped{
+    transform:scale(0);
+    opacity:0;
+}
+
+/* ================= LETTER ================= */
+
+.envelope{
+    width:min(500px,90%);
+    height:300px;
+
+    margin:30px auto;
+
+    background:#fff8fb;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    box-shadow:0 20px 50px rgba(120,50,80,.15);
+
+    position:relative;
+    overflow:hidden;
+}
+
+.envelope::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:
+        linear-gradient(135deg,transparent 49%,#f6c1d5 50%,transparent 51%),
+        linear-gradient(225deg,transparent 49%,#f6c1d5 50%,transparent 51%);
+}
+
+.envelope-content{
+    position:relative;
+    z-index:2;
+
+    font-size:55px;
+
+    transition:.4s;
+}
+
+.envelope.open .envelope-content{
+    transform:translateY(-20px);
+}
+
+.letter{
+    display:none;
+
+    text-align:left;
+
+    background:white;
+    border-radius:20px;
+
+    padding:25px;
+
+    line-height:1.9;
+
+    color:#765164;
+
+    animation:letterShow .5s ease;
+}
+
+.letter.show{
+    display:block;
+}
+
+@keyframes letterShow{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* ================= REASONS ================= */
+
+.reasons{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+
+    margin:30px auto;
+    max-width:750px;
+}
+
+.reason-card{
+    height:160px;
+    perspective:1000px;
+    cursor:pointer;
+}
+
+.reason-inner{
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+    transition:transform .7s;
+    transform-style:preserve-3d;
+}
+
+.reason-card.flipped .reason-inner{
+    transform:rotateY(180deg);
+}
+
+.reason-front,
+.reason-back{
+    position:absolute;
+    inset:0;
+
+    backface-visibility:hidden;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:15px;
+
+    box-shadow:0 10px 25px rgba(130,60,90,.1);
+}
+
+.reason-front{
+    background:rgba(255,255,255,.8);
+    font-size:38px;
+}
+
+.reason-back{
+    background:linear-gradient(135deg,#fff,#ffe8f1);
+    transform:rotateY(180deg);
+
+    font-size:13px;
+    line-height:1.6;
+}
+
+/* ================= GIFT ================= */
+
+.gift{
+    font-size:120px;
+    cursor:pointer;
+
+    display:inline-block;
+
+    animation:giftFloat 2s ease-in-out infinite;
+}
+
+@keyframes giftFloat{
+    0%,100%{
+        transform:translateY(0) rotate(-2deg);
+    }
+    50%{
+        transform:translateY(-10px) rotate(2deg);
+    }
+}
+
+.gift.opened{
+    animation:giftOpen .6s forwards;
+}
+
+@keyframes giftOpen{
+    50%{
+        transform:scale(1.3) rotate(10deg);
+    }
+    100%{
+        transform:scale(.7);
+        opacity:.4;
+    }
+}
+
+.final-message{
+    display:none;
+    animation:finalShow .8s ease;
+}
+
+.final-message.show{
+    display:block;
+}
+
+@keyframes finalShow{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti{
+    position:fixed;
+    width:9px;
+    height:14px;
+
+    top:-20px;
+
+    z-index:2000;
+    pointer-events:none;
+
+    animation:confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:650px){
+
+    .page{
+        padding:75px 15px 30px;
+    }
+
+    .card{
+        padding:28px 18px;
+        border-radius:25px;
+    }
+
+    .balloons{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .balloon{
+        height:130px;
+    }
+
+    .reasons{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reason-card{
+        height:145px;
+    }
+
+    .cake{
+        font-size:85px;
+    }
+
+    .gift{
+        font-size:100px;
+    }
+}
+
+@media(max-width:380px){
+
+    .balloon{
+        height:115px;
+        font-size:30px;
+    }
+
+    .reasons{
+        gap:10px;
+    }
+
+    .reason-card{
+        height:135px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= FLOATING HEARTS ================= -->
+
+<div class="bg-hearts" id="bgHearts"></div>
+
+<!-- ================= MUSIC BUTTON ================= -->
+
+<button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+    🔇
+</button>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 0 : WELCOME -->
+<!-- ========================================================= -->
+
+<section class="page active" id="page0">
+
+    <div class="container">
+
+        <div class="big-heart">
+            💗
+        </div>
+
+        <div class="small-title">
+            A LITTLE SURPRISE FOR
+        </div>
+
+        <h1>Riya</h1>
+
+        <p class="subtitle">
+            Hey Riya! 🌸<br>
+            Someone made a little birthday magic for you...
+            <br>
+            Ready to open it? ✨
+        </p>
+
+        <button class="btn" onclick="startSurprise()">
+            Tap to Begin ✨
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 1 : BIRTHDAY -->
+<!-- ========================================================= -->
+
+<section class="page" id="page1">
+
+    <div class="container">
+
+        <div class="small-title">
+            PAGE 1 OF 5
+        </div>
+
+        <h2>Happy Birthday 🎂</h2>
+
+        <div class="card">
+
+            <div class="cake">
+                🎂
+            </div>
+
+            <h3>Happy Birthday Riya 💗</h3>
+
+            <p class="subtitle">
+                Wishing you a beautiful day filled with
+                happiness, smiles and lots of sweet moments. 🌸
+            </p>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>DAYS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>HOURS</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>MINUTES</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>SECONDS</span>
+                </div>
+
+            </div>
+
+            <p class="message">
+                May your birthday bring you countless reasons
+                to smile and many beautiful memories to keep. 💕
+                <br><br>
+                Keep smiling, keep shining and always stay happy! 🌷
+            </p>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="btn secondary" onclick="showPage(0)">
+                ← Home
+            </button>
+
+            <button class="btn" onclick="showPage(2)">
+                Next → 💕
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 2 : WISHES -->
+<!-- ========================================================= -->
+
+<section class="page" id="page2">
+
+    <div class="container">
+
+        <div class="small-title">
+            PAGE 2 OF 5
+        </div>
+
+        <h2>Balloon Wishes 🎈</h2>
+
+        <p class="subtitle">
+            Tap the balloons and discover some birthday wishes! 💗
+        </p>
+
+        <div class="card">
+
+            <div class="balloons">
+
+                <div class="balloon" onclick="popBalloon(this,'May your days always be filled with happiness! 🌸')">
+                    🎈
+                </div>
+
+                <div class="balloon" onclick="popBalloon(this,'May all your beautiful dreams come true! ✨')">
+                    🎈
+                </div>
+
+                <div class="balloon" onclick="popBalloon(this,'Keep smiling because your smile is precious! 😊')">
+                    🎈
+                </div>
+
+                <div class="balloon" onclick="popBalloon(this,'May this year bring you amazing memories! 💕')">
+                    🎈
+                </div>
+
+                <div class="balloon" onclick="popBalloon(this,'Wishing you lots of peace, joy and success! 🌷')">
+                    🎈
+                </div>
+
+                <div class="balloon" onclick="popBalloon(this,'Have the happiest birthday ever! 🎂')">
+                    🎈
+                </div>
+
+            </div>
+
+            <p id="balloonMessage" class="message">
+                Tap a balloon 🎈
+            </p>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="btn secondary" onclick="showPage(1)">
+                ← Birthday
+            </button>
+
+            <button class="btn" onclick="showPage(3)">
+                Next → 💌
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 3 : LETTER -->
+<!-- ========================================================= -->
+
+<section class="page" id="page3">
+
+    <div class="container">
+
+        <div class="small-title">
+            PAGE 3 OF 5
+        </div>
+
+        <h2>A Little Letter 💌</h2>
+
+        <p class="subtitle">
+            There's something inside this envelope for you...
+        </p>
+
+        <div class="card">
+
+            <div class="envelope" id="envelope" onclick="openLetter()">
+
+                <div class="envelope-content">
+                    💌
+                </div>
+
+            </div>
+
+            <div class="letter" id="letter">
+
+                <h3>Dear Riya 🌷</h3>
+
+                <p>
+                    Wishing you a very happy birthday! 🎂
+                </p>
+
+                <p>
+                    I hope this little surprise makes your day
+                    a little brighter and gives you a reason to smile.
+                </p>
+
+                <p>
+                    May the coming year be full of good moments,
+                    new experiences, happiness and success.
+                </p>
+
+                <p>
+                    Always keep being the wonderful person you are,
+                    and don't forget to enjoy all the little moments
+                    that make life special. ✨
+                </p>
+
+                <p>
+                    Have an amazing birthday and a beautiful year ahead! 💗
+                </p>
+
+                <div class="signature">
+                    With lots of good wishes 🌸
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="btn secondary" onclick="showPage(2)">
+                ← Wishes
+            </button>
+
+            <button class="btn" onclick="showPage(4)">
+                Next → 🌷
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 4 : REASONS -->
+<!-- ========================================================= -->
+
+<section class="page" id="page4">
+
+    <div class="container">
+
+        <div class="small-title">
+            PAGE 4 OF 5
+        </div>
+
+        <h2>Little Reasons 🌸</h2>
+
+        <p class="subtitle">
+            Tap each card to reveal a little message. 💕
+        </p>
+
+        <div class="card">
+
+            <div class="reasons">
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            🌸
+                        </div>
+
+                        <div class="reason-back">
+                            You deserve lots of happiness and beautiful moments.
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            😊
+                        </div>
+
+                        <div class="reason-back">
+                            Your smile can make an ordinary moment feel special.
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            ✨
+                        </div>
+
+                        <div class="reason-back">
+                            You bring a positive and happy vibe around you.
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            🌷
+                        </div>
+
+                        <div class="reason-back">
+                            You deserve a year full of peaceful and happy days.
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            💫
+                        </div>
+
+                        <div class="reason-back">
+                            Keep believing in yourself and your dreams.
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="reason-card" onclick="flipCard(this)">
+                    <div class="reason-inner">
+
+                        <div class="reason-front">
+                            💗
+                        </div>
+
+                        <div class="reason-back">
+                            Because today is your special day and you deserve to celebrate!
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="btn secondary" onclick="showPage(3)">
+                ← Letter
+            </button>
+
+            <button class="btn" onclick="showPage(5)">
+                Final Surprise → 🎁
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ========================================================= -->
+<!-- PAGE 5 : FINAL SURPRISE -->
+<!-- ========================================================= -->
+
+<section class="page" id="page5">
+
+    <div class="container">
+
+        <div class="small-title">
+            PAGE 5 OF 5
+        </div>
+
+        <h2>One Last Surprise 🎁</h2>
+
+        <div class="card">
+
+            <p class="subtitle">
+                You made it till the end! 💗
+                <br>
+                Now tap the gift...
+            </p>
+
+            <div
+                class="gift"
+                id="gift"
+                onclick="openGift()"
+            >
+                🎁
+            </div>
+
+            <div class="final-message" id="finalMessage">
+
+                <h2>Stay Happy, Riya! 💕</h2>
+
+                <p class="message">
+
+                    Happy Birthday once again! 🎂✨
+
+                    <br><br>
+
+                    May your life always have
+                    beautiful memories,
+                    genuine smiles,
+                    peaceful moments
+                    and lots of reasons to celebrate.
+
+                    <br><br>
+
+                    Keep smiling and keep shining! 🌸
+
+                </p>
+
+                <div class="signature">
+                    Have a wonderful birthday! 🎉
+                </div>
+
+                <br>
+
+                <button class="btn" onclick="celebrate()">
+                    Celebrate 🎉
+                </button>
+
+                <button class="btn secondary" onclick="shareWebsite()">
+                    Share 💌
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="navigation">
+
+            <button class="btn secondary" onclick="showPage(4)">
+                ← Reasons
+            </button>
+
+            <button class="btn" onclick="showPage(0)">
+                Replay 🔄
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<script>
+
+/* =========================================================
+   PAGE NAVIGATION
+========================================================= */
+
+function showPage(number){
+
+    document.querySelectorAll('.page').forEach(page=>{
+        page.classList.remove('active');
+    });
+
+    const page = document.getElementById('page' + number);
+
+    if(page){
+        page.classList.add('active');
+    }
+
+    window.scrollTo({
+        top:0,
+        behavior:'smooth'
+    });
+}
+
+
+/* =========================================================
+   START SURPRISE + MUSIC
+========================================================= */
+
+function startSurprise(){
+
+    startMusic();
+
+    showPage(1);
+}
+
+
+/* =========================================================
+   GENERATED CUTE MUSIC
+   No MP3 required
+========================================================= */
+
+let audioContext = null;
+let musicTimer = null;
+let musicPlaying = false;
+
+let noteIndex = 0;
+
+const melody = [
+    523.25,
+    659.25,
+    783.99,
+    659.25,
+
+    587.33,
+    698.46,
+    880.00,
+    698.46,
+
+    523.25,
+    659.25,
+    783.99,
+    987.77,
+
+    880.00,
+    783.99,
+    659.25,
+    523.25
+];
+
+
+function startMusic(){
+
+    if(musicPlaying) return;
+
+    try{
+
+        if(!audioContext){
+
+            audioContext =
+                new (window.AudioContext || window.webkitAudioContext)();
+
+        }
+
+        if(audioContext.state === 'suspended'){
+            audioContext.resume();
+        }
+
+        musicPlaying = true;
+
+        document.getElementById('musicBtn').innerHTML = "🎵";
+
+        playNextNote();
+
+    }catch(error){
+
+        console.log("Music unavailable:",error);
+
+    }
+}
+
+
+function playNextNote(){
+
+    if(!musicPlaying) return;
+
+    const frequency = melody[noteIndex];
+
+    noteIndex++;
+
+    if(noteIndex >= melody.length){
+        noteIndex = 0;
+    }
+
+    const oscillator = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+
+    oscillator.type = "sine";
+
+    oscillator.frequency.setValueAtTime(
+        frequency,
+        audioContext.currentTime
+    );
+
+    gain.gain.setValueAtTime(
+        0,
+        audioContext.currentTime
+    );
+
+    gain.gain.linearRampToValueAtTime(
+        0.08,
+        audioContext.currentTime + 0.03
+    );
+
+    gain.gain.linearRampToValueAtTime(
+        0,
+        audioContext.currentTime + 0.42
+    );
+
+    oscillator.connect(gain);
+    gain.connect(audioContext.destination);
+
+    oscillator.start();
+
+    oscillator.stop(
+        audioContext.currentTime + 0.45
+    );
+
+    musicTimer = setTimeout(
+        playNextNote,
+        470
+    );
+}
+
+
+function stopMusic(){
+
+    musicPlaying = false;
+
+    clearTimeout(musicTimer);
+
+    document.getElementById('musicBtn').innerHTML = "🔇";
+}
+
+
+function toggleMusic(){
+
+    if(musicPlaying){
+
+        stopMusic();
+
+    }else{
+
+        startMusic();
+
+    }
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+const heartContainer =
+    document.getElementById('bgHearts');
+
+const heartSymbols = [
+    '💗',
+    '💕',
+    '💖',
+    '🌸',
+    '✨',
+    '💞'
+];
+
+
+function createHeart(){
+
+    const heart =
+        document.createElement('div');
+
+    heart.className = 'heart';
+
+    heart.innerHTML =
+        heartSymbols[
+            Math.floor(
+                Math.random() * heartSymbols.length
+            )
+        ];
+
+    heart.style.left =
+        Math.random() * 100 + '%';
+
+    heart.style.fontSize =
+        (12 + Math.random() * 20) + 'px';
+
+    heart.style.animationDuration =
+        (7 + Math.random() * 7) + 's';
+
+    heart.style.animationDelay =
+        Math.random() * 3 + 's';
+
+    heartContainer.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },15000);
+}
+
+
+setInterval(createHeart,700);
+
+
+/* =========================================================
+   COUNTDOWN
+========================================================= */
+
+/*
+   CHANGE THESE TWO NUMBERS IF NEEDED.
+
+   Example:
+   January 15  -> month = 1, day = 15
+   December 31 -> month = 12, day = 31
+*/
+
+const BIRTHDAY_MONTH = 12;
+const BIRTHDAY_DAY = 31;
+
+
+function getNextBirthday(){
+
+    const now = new Date();
+
+    let year = now.getFullYear();
+
+    let birthday =
+        new Date(
+            year,
+            BIRTHDAY_MONTH - 1,
+            BIRTHDAY_DAY,
+            0,
+            0,
+            0
+        );
+
+    if(birthday <= now){
+
+        birthday =
+            new Date(
+                year + 1,
+                BIRTHDAY_MONTH - 1,
+                BIRTHDAY_DAY,
+                0,
+                0,
+                0
+            );
+
+    }
+
+    return birthday;
+}
+
+
+function updateCountdown(){
+
+    const now = new Date();
+
+    const birthday =
+        getNextBirthday();
+
+    const difference =
+        birthday - now;
+
+    if(difference <= 0) return;
+
+    const days =
+        Math.floor(
+            difference / (1000 * 60 * 60 * 24)
+        );
+
+    const hours =
+        Math.floor(
+            (difference / (1000 * 60 * 60)) % 24
+        );
+
+    const minutes =
+        Math.floor(
+            (difference / (1000 * 60)) % 60
+        );
+
+    const seconds =
+        Math.floor(
+            (difference / 1000) % 60
+        );
+
+    document.getElementById('days').innerText =
+        String(days).padStart(2,'0');
+
+    document.getElementById('hours').innerText =
+        String(hours).padStart(2,'0');
+
+    document.getElementById('minutes').innerText =
+        String(minutes).padStart(2,'0');
+
+    document.getElementById('seconds').innerText =
+        String(seconds).padStart(2,'0');
+}
+
+
+updateCountdown();
+
+setInterval(updateCountdown,1000);
+
+
+/* =========================================================
+   BALLOONS
+========================================================= */
+
+function popBalloon(balloon,message){
+
+    if(balloon.classList.contains('popped')){
+        return;
+    }
+
+    balloon.classList.add('popped');
+
+    document.getElementById(
+        'balloonMessage'
+    ).innerText = message;
+
+    createSmallConfetti(
+        balloon.getBoundingClientRect().left +
+        balloon.offsetWidth / 2,
+
+        balloon.getBoundingClientRect().top
+    );
+}
+
+
+/* =========================================================
+   LETTER
+========================================================= */
+
+function openLetter(){
+
+    const envelope =
+        document.getElementById('envelope');
+
+    const letter =
+        document.getElementById('letter');
+
+    envelope.classList.add('open');
+
+    letter.classList.add('show');
+
+}
+
+
+/* =========================================================
+   REASON CARDS
+========================================================= */
+
+function flipCard(card){
+
+    card.classList.toggle('flipped');
+
+}
+
+
+/* =========================================================
+   FINAL GIFT
+========================================================= */
+
+let giftOpened = false;
+
+
+function openGift(){
+
+    if(giftOpened) return;
+
+    giftOpened = true;
+
+    const gift =
+        document.getElementById('gift');
+
+    const finalMessage =
+        document.getElementById('finalMessage');
+
+    gift.classList.add('opened');
+
+    setTimeout(()=>{
+
+        finalMessage.classList.add('show');
+
+        celebrate();
+
+    },500);
+
+}
+
+
+/* =========================================================
+   CONFETTI
+========================================================= */
+
+function celebrate(){
+
+    for(let i=0;i<100;i++){
+
+        setTimeout(()=>{
+
+            const piece =
+                document.createElement('div');
+
+            piece.className =
+                'confetti';
+
+            piece.innerHTML =
+                ['💗','💕','✨','🌸','🎉','💖']
+                [Math.floor(Math.random()*6)];
+
+            piece.style.left =
+                Math.random()*100 + 'vw';
+
+            piece.style.fontSize =
+                (10 + Math.random()*15) + 'px';
+
+            piece.style.animationDuration =
+                (2 + Math.random()*3) + 's';
+
+            document.body.appendChild(piece);
+
+            setTimeout(()=>{
+                piece.remove();
+            },5000);
+
+        },i*20);
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL CONFETTI
+========================================================= */
+
+function createSmallConfetti(x,y){
+
+    for(let i=0;i<15;i++){
+
+        const piece =
+            document.createElement('div');
+
+        piece.className =
+            'confetti';
+
+        piece.innerHTML =
+            ['💗','✨','🌸','💕']
+            [Math.floor(Math.random()*4)];
+
+        piece.style.left =
+            x + 'px';
+
+        piece.style.top =
+            y + 'px';
+
+        piece.style.animationDuration =
+            (1 + Math.random()*1.5) + 's';
+
+        document.body.appendChild(piece);
+
+        setTimeout(()=>{
+            piece.remove();
+        },2500);
+
+    }
+
+}
+
+
+/* =========================================================
+   SHARE
+========================================================= */
+
+function shareWebsite(){
+
+    const url =
+        window.location.href;
+
+    const text =
+        "🎂 Happy Birthday Riya! 💗✨";
+
+    if(navigator.share){
+
+        navigator.share({
+            title:"Happy Birthday Riya 💗",
+            text:text,
+            url:url
+        }).catch(()=>{});
+
+    }else{
+
+        const whatsapp =
+            "https://wa.me/?text=" +
+            encodeURIComponent(
+                text + "\n" + url
+            );
+
+        window.open(
+            whatsapp,
+            "_blank"
+        );
+
+    }
+
+}
+
+
+/* =========================================================
+   PREVENT ACCIDENTAL TEXT SELECTION
+========================================================= */
+
+document.addEventListener(
+    'contextmenu',
+    function(e){
+        // Website stays normal; no restriction.
+    }
+);
+
+</script>
+
+</body>
+</html>
